@@ -1,4 +1,7 @@
-# React + TypeScript + Vite
+# DUDU Pizza
+
+<img width="1389" height="892" alt="Снимок экрана 2026-05-17 165731" src="https://github.com/user-attachments/assets/d4638c49-21b6-4052-98e9-dc496f2d37ef" />
+
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
